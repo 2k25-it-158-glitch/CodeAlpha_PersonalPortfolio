@@ -1,0 +1,289 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+}
+
+ body {
+    background-color: rgb(248, 250, 252);
+    color: rgb(15, 23, 42);   
+    line-height: 1.5;
+}
+
+/* 2. NAVIGATION BAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid rgb(226, 232, 240);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+    color: rgb(37, 99, 235); /* Royal Blue */
+}
+
+.navlinks {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.navlinks a {
+    color: rgb(100, 116, 139);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    transition: color 0.2s ease;
+}
+
+.navlinks a:hover {
+    color: rgb(37, 99, 235);
+}
+
+/* 3. HERO SECTION (Zainulabdin intro) */
+.hero-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 8%;
+    min-height: 75vh;
+    gap: 50px;
+}
+
+.hero-content {
+    flex: 1.2;
+}
+
+.hero-content h1 {
+    font-size: 52px;
+    font-weight: 800;
+    color: rgb(15, 23, 42);
+    line-height: 1.1;
+    letter-spacing: -1px;
+    margin-bottom: 15px;
+}
+
+.highlight {
+    color: rgb(37, 99, 235); /* Accent color on your name */
+}
+
+.hero-content p {
+    font-size: 20px;
+    color: rgb(71, 85, 105);
+    margin-bottom: 30px;
+}
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    padding: 14px 28px;
+    background-color: rgb(37, 99, 235);
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    border-radius: 6px;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+    background-color: rgb(29, 78, 216);
+    transform: translateY(-2px);
+}
+
+/* AVATAR/PROFILE PIC */
+.hero-image {
+    flex: 0.8;
+    display: flex;
+    justify-content: center;
+}
+
+.profile-pic {
+    width: 260px;
+    height: 260px;
+    border-radius: 20px; /* Rounded Square modern look, not round circle */
+    object-fit: cover;
+    border: 1px solid rgb(226, 232, 240);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+ .about-section {
+    padding: 100px 8%;
+    background-color: white; /* Clean Contrast */
+    border-top: 1px solid rgb(241, 245, 249);
+    border-bottom: 1px solid rgb(241, 245, 249);
+    text-align: center;
+}
+.about-section h2, .projects-section h2, .contact-section h2 {
+    font-size: 32px;
+    font-weight: 800;
+    color: rgb(15, 23, 42);
+    margin-bottom: 20px;
+    letter-spacing: -0.5px;
+}
+
+.about-section p {
+    max-width: 700px;
+    margin: 0 auto 40px auto;
+    font-size: 18px;
+    color: rgb(71, 85, 105);
+}
+
+.skill-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.skills-badge {
+    background-color: rgb(241, 245, 249);
+    color: rgb(51, 65, 85);
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 14px;
+    border: 1px solid rgb(226, 232, 240);
+    transition: all 0.2s ease;
+cursor: pointer;
+}
+
+.skills-badge:hover {
+    background-color: rgb(226, 232, 240);
+    color: rgb(15, 23, 42);
+}
+
+/* 5. PROJECTS SECTION (Clean Grid) */
+.projects-section {
+    padding: 100px 8%;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.project-card {
+    background-color: white;
+    padding: 35px 25px;
+    border-radius: 10px;
+    border: 1px solid rgb(226, 232, 240);
+    transition: all 0.25s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.project-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.04);
+    border-color: rgb(203, 213, 225);
+}
+
+.project-card h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: rgb(15, 23, 42);
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    color: rgb(71, 85, 105);
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    flex-grow: 1;
+}
+
+.project-links {
+    margin-top: auto;
+}
+
+.proj-btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+    background-color: rgb(248, 250, 252);
+    color: rgb(51, 65, 85);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    border-radius: 6px;
+    border: 1px solid rgb(226, 232, 240);
+    transition: all 0.2s ease;
+}
+
+.proj-btn:hover {
+    background-color: rgb(37, 99, 235);
+    color: white;
+    border-color: rgb(37, 99, 235);
+}
+
+ .contact-section {
+    padding: 100px 8%;
+    background-color: white; /* Clean Contrast */
+    border-top: 1px solid rgb(241, 245, 249);
+    text-align: center;
+}
+
+.contact-section p {
+    margin-bottom: 30px;
+    color: rgb(71, 85, 105);
+    font-size: 18px;
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* 7. FOOTER */
+.footer {
+    text-align: center;
+    padding: 30px;
+    background-color: white;
+    border-top: 1px solid rgb(241, 245, 249);
+    color: rgb(148, 163, 184);
+    font-size: 14px;
+}
+
+/* 8. MOBILE RESPONSIVENESS */
+@media (max-width: 900px) {
+    .hero-section {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 50px 5%;
+        gap: 30px;
+    }
+    .hero-content h1 {
+        font-size: 38px;
+    }
+    .profile-pic {
+        width: 200px;
+        height: 200px;
+    }
+    .navbar {
+        padding: 15px 5%;
+    }
+    .navlinks {
+        gap: 20px;
+    }
+}
+.navlinks a.active-nav {
+    color: rgb(37, 99, 235);  
+    border-bottom: 2px solid rgb(37, 99, 235);
+    padding-bottom: 4px;
+}
