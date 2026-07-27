@@ -1,4 +1,4 @@
-* {
+  * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -6,13 +6,12 @@
     scroll-behavior: smooth;
 }
 
- body {
+body {
     background-color: rgb(248, 250, 252);
     color: rgb(15, 23, 42);   
     line-height: 1.5;
 }
 
-/* 2. NAVIGATION BAR */
 .navbar {
     display: flex;
     justify-content: space-between;
@@ -28,7 +27,7 @@
 .logo {
     font-size: 24px;
     font-weight: 800;
-    color: rgb(37, 99, 235); /* Royal Blue */
+    color: rgb(37, 99, 235);
 }
 
 .navlinks {
@@ -49,7 +48,6 @@
     color: rgb(37, 99, 235);
 }
 
-/* 3. HERO SECTION (Zainulabdin intro) */
 .hero-section {
     display: flex;
     justify-content: space-between;
@@ -64,16 +62,18 @@
 }
 
 .hero-content h1 {
-    font-size: 52px;
+    font-size: 56px;
     font-weight: 800;
     color: rgb(15, 23, 42);
     line-height: 1.1;
-    letter-spacing: -1px;
-    margin-bottom: 15px;
+    letter-spacing: -1.5px;
+    margin-bottom: 20px;
 }
 
 .highlight {
-    color: rgb(37, 99, 235); /* Accent color on your name */
+    background: linear-gradient(135deg, rgb(37, 99, 235), rgb(99, 102, 241));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
 }
 
 .hero-content p {
@@ -82,25 +82,24 @@
     margin-bottom: 30px;
 }
 
-/* BUTTONS */
 .btn {
     display: inline-block;
-    padding: 14px 28px;
-    background-color: rgb(37, 99, 235);
+    padding: 14px 30px;
+    background: linear-gradient(135deg, rgb(37, 99, 235), rgb(29, 78, 216));
     color: white;
     text-decoration: none;
     font-weight: 600;
     font-size: 16px;
-    border-radius: 6px;
-    transition: background 0.2s ease, transform 0.2s ease;
+    border-radius: 8px;
+    box-shadow: 0 4px 14px rgba(37, 99, 235, 0.3);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .btn:hover {
-    background-color: rgb(29, 78, 216);
-    transform: translateY(-2px);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(37, 99, 235, 0.4);
 }
 
-/* AVATAR/PROFILE PIC */
 .hero-image {
     flex: 0.8;
     display: flex;
@@ -108,26 +107,29 @@
 }
 
 .profile-pic {
-    width: 260px;
-    height: 260px;
-    border-radius: 20px; /* Rounded Square modern look, not round circle */
+    width: 250px;
+    height: 250px;
+    border-radius: 50px;
     object-fit: cover;
     border: 1px solid rgb(226, 232, 240);
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
 }
- .about-section {
+
+.about-section {
     padding: 100px 8%;
-    background-color: white; /* Clean Contrast */
+    background-color: white;
     border-top: 1px solid rgb(241, 245, 249);
     border-bottom: 1px solid rgb(241, 245, 249);
     text-align: center;
 }
+
 .about-section h2, .projects-section h2, .contact-section h2 {
     font-size: 32px;
     font-weight: 800;
     color: rgb(15, 23, 42);
     margin-bottom: 20px;
     letter-spacing: -0.5px;
+    text-align: center;
 }
 
 .about-section p {
@@ -149,21 +151,76 @@
 .skills-badge {
     background-color: rgb(241, 245, 249);
     color: rgb(51, 65, 85);
-    padding: 8px 16px;
-    border-radius: 6px;
+    padding: 10px 20px;
+    border-radius: 20px;
     font-weight: 600;
     font-size: 14px;
-    border: 1px solid rgb(226, 232, 240);
-    transition: all 0.2s ease;
-cursor: pointer;
+    border: 1px solid rgba(226, 232, 240, 0.5);
+    cursor: pointer;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .skills-badge:hover {
-    background-color: rgb(226, 232, 240);
+    background-color: rgba(37, 99, 235, 0.08);
+    color: rgb(37, 99, 235);
+    border-color: rgba(37, 99, 235, 0.3);
+    transform: scale(1.05);
+}
+
+.skills-section {
+    padding: 100px 8%;
+    text-align: center;
+}
+
+.skills-section h2 {
+    font-size: 32px;
+    font-weight: 800;
+    color: rgb(15, 23, 42);
+    margin-bottom: 12px;
+    letter-spacing: -0.5px;
+}
+
+.skills-subtitle {
+    color: rgb(100, 116, 139);
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.skill-card {
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 14px;
+    border: 1px solid rgba(226, 232, 240, 0.8);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.skill-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(37, 99, 235, 0.3);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.08);
+}
+
+.skill-icon {
+    font-size: 32px;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.skill-card h4 {
+    font-size: 15px;
+    font-weight: 700;
     color: rgb(15, 23, 42);
 }
 
-/* 5. PROJECTS SECTION (Clean Grid) */
 .projects-section {
     padding: 100px 8%;
 }
@@ -177,18 +234,22 @@ cursor: pointer;
 
 .project-card {
     background-color: white;
-    padding: 35px 25px;
-    border-radius: 10px;
-    border: 1px solid rgb(226, 232, 240);
-    transition: all 0.25s ease;
+    padding: 40px 30px;
+    border-radius: 14px;
+    border: 1px solid rgba(226, 232, 240, 0.8);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
     display: flex;
     flex-direction: column;
+    position: relative;
+    overflow: hidden;
 }
 
 .project-card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.04);
-    border-color: rgb(203, 213, 225);
+    transform: translateY(-6px);
+    border-color: rgba(37, 99, 235, 0.3);
+    color: blue;    
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 10px 10px -5px rgba(0, 0, 0, 0.02);
 }
 
 .project-card h3 {
@@ -214,26 +275,27 @@ cursor: pointer;
     display: block;
     width: 100%;
     text-align: center;
-    padding: 10px;
+    padding: 12px;
     background-color: rgb(248, 250, 252);
     color: rgb(51, 65, 85);
     text-decoration: none;
     font-weight: 600;
     font-size: 14px;
-    border-radius: 6px;
+    border-radius: 8px;
     border: 1px solid rgb(226, 232, 240);
-    transition: all 0.2s ease;
+    transition: all 0.25s ease;
 }
 
 .proj-btn:hover {
-    background-color: rgb(37, 99, 235);
+    background: linear-gradient(135deg, rgb(37, 99, 235), rgb(29, 78, 216));
     color: white;
-    border-color: rgb(37, 99, 235);
+    border-color: transparent;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
 }
 
- .contact-section {
+.contact-section {
     padding: 100px 8%;
-    background-color: white; /* Clean Contrast */
+    background-color: white;
     border-top: 1px solid rgb(241, 245, 249);
     text-align: center;
 }
@@ -250,7 +312,6 @@ cursor: pointer;
     gap: 20px;
 }
 
-/* 7. FOOTER */
 .footer {
     text-align: center;
     padding: 30px;
@@ -260,7 +321,6 @@ cursor: pointer;
     font-size: 14px;
 }
 
-/* 8. MOBILE RESPONSIVENESS */
 @media (max-width: 900px) {
     .hero-section {
         flex-direction: column-reverse;
@@ -282,6 +342,7 @@ cursor: pointer;
         gap: 20px;
     }
 }
+
 .navlinks a.active-nav {
     color: rgb(37, 99, 235);  
     border-bottom: 2px solid rgb(37, 99, 235);
